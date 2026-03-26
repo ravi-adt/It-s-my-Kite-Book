@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Launching It's My Kite</title>
+  <meta http-equiv="refresh" content="0; url=./adt/index.html">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      color: #3d2b1f;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    main {
+      max-width: 32rem;
+      padding: 2rem;
+    }
+
+    a {
+      color: #8b2252;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p>Launching the course...</p>
+    <p><a id="launch-link" href="./adt/index.html">Open the course</a></p>
+    <noscript>
+      <p>JavaScript is disabled. Use the link above if the course does not open automatically.</p>
+    </noscript>
+  </main>
+  <script>
+    (function () {
+      var destination = "./adt/index.html" + window.location.search + window.location.hash;
+      var launchLink = document.getElementById("launch-link");
+
+      if (launchLink) {
+        launchLink.href = destination;
+      }
+
+      window.location.replace(destination);
+    })();
+  </script>
+</body>
+</html>
